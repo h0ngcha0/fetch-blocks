@@ -1,0 +1,12 @@
+{
+  "name": "alephium-blocks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.ts",
+    "once": "node index.ts --once"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
